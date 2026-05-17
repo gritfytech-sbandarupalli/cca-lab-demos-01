@@ -1,0 +1,20 @@
+{
+  "name": "enterprise-standards-mcp-server",
+  "version": "0.1.0",
+  "description": "Local MCP server exposing enterprise Azure standards for Claude learning labs.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "tsx": "^4.20.0",
+    "@types/node": "^22.0.0"
+  }
+}

@@ -1,0 +1,15 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- script: terraform init
+  displayName: Terraform Init
+
+- script: terraform plan
+  displayName: Terraform Plan
+
+- script: terraform apply -auto-approve
+  displayName: Terraform Apply

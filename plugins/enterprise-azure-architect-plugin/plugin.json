@@ -1,0 +1,6 @@
+{
+  "name": "enterprise-azure-architect",
+  "version": "0.1.0",
+  "description": "Learning skeleton for packaging Azure architecture skills, subagents, hooks, and MCP config.",
+  "notes": "Validate current Claude Code plugin schema before publishing."
+}

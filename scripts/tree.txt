@@ -1,0 +1,24 @@
+claude-enterprise-architect-lab/
+├── CLAUDE.md
+├── README.md
+├── START_HERE.md
+├── ENTERPRISE_LABS.md
+├── CONCEPT_HIERARCHY.md
+├── DECISION_MATRIX.md
+├── USE_CASE_CATALOG.md
+├── .claude/
+│   ├── settings.json
+│   ├── settings.local.example.json
+│   ├── agents/
+│   ├── skills/
+│   ├── hooks/
+│   ├── output-styles/
+│   └── commands/legacy/
+├── .mcp.json
+├── mcp/
+│   └── enterprise-standards-server/
+├── api-examples/
+├── scenarios/
+├── templates/
+├── docs/
+└── scripts/

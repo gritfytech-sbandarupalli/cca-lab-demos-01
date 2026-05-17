@@ -1,0 +1,70 @@
+{
+  "standards": {
+    "private-endpoint": {
+      "purpose": "Keep sensitive PaaS data plane traffic private.",
+      "required_controls": [
+        "Private endpoint subnet with documented CIDR",
+        "Private DNS zone linked to required VNets",
+        "Public network access disabled unless exception approved",
+        "Firewall/NSG rules documented",
+        "Validation using nslookup and connection tests"
+      ],
+      "evidence": [
+        "Private endpoint resource ID",
+        "Private IP",
+        "DNS record",
+        "NSG/firewall rule IDs",
+        "Test results"
+      ]
+    },
+    "azure-ai-search": {
+      "purpose": "Provide secure retrieval layer for enterprise RAG.",
+      "required_controls": [
+        "Managed identity access to source data",
+        "Index-level access strategy",
+        "Private endpoint for restricted data",
+        "Diagnostic logs enabled",
+        "Document ingestion pipeline ownership"
+      ],
+      "evidence": [
+        "Indexer/data source config",
+        "RBAC assignments",
+        "Network access setting",
+        "Diagnostic settings"
+      ]
+    },
+    "apim": {
+      "purpose": "Govern API exposure, authentication, throttling, and backend routing.",
+      "required_controls": [
+        "JWT validation where applicable",
+        "Rate limit and quota policies",
+        "Named values stored securely",
+        "API versioning",
+        "Diagnostics and correlation IDs"
+      ],
+      "evidence": [
+        "OpenAPI spec",
+        "policy XML",
+        "pipeline logs",
+        "test results"
+      ]
+    },
+    "terraform": {
+      "purpose": "Enable repeatable IaC with secure defaults.",
+      "required_controls": [
+        "provider pinning",
+        "remote state",
+        "variables with validation",
+        "mandatory tags",
+        "diagnostic settings",
+        "plan output attached to PR/change"
+      ],
+      "evidence": [
+        "terraform plan",
+        "module README",
+        "example usage",
+        "policy scan results"
+      ]
+    }
+  }
+}
